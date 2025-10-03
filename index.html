@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Nook Orders!</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<style>
+    body { 
+            background-image: url(https://i.pinimg.com/1200x/8e/ed/54/8eed548670f115f05ee16f55e6ca5e97.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+    }
+        
+</style>
+<body>
+    <div style="background: rgba(225, 225, 225, 0.8); padding: 20px; border-radius: 10px; max-width: 500px; margin: 40px auto;">
+        <h1>Book Nook Orders!</h1>
+        <input id="name" placeholder="Name">
+        <input id="address" placeholder="Address">
+        <input id="contact" placeholder="Contact">
+    </div>
+</body>
+<body>
+    <div style="background: rgba(225, 225, 225, 0.8); padding: 20px; border-radius: 10px; max-width: 500px; margin: 40px auto;">
+        <h2>Select Books:</h2>
+        <label><input type="checkbox" id="Better than the movies">Better than the movies (₱ 540.20)</label>
+        <label><input type="checkbox" id="The Song of Achilles">The Song of Achilles (₱ 500.20)</label>
+        <label><input type="checkbox" id="The Six of Crows">The Six of Crows(₱ 400.70)</label>
+        <label><input type="checkbox" id="Frankenstein and Cleopatra">Frankenstein and Cleopatra (₱ 599)</label>
+
+    <button py-click="order">Order</button>
+    <div id="summary"></div>
+
+   <script type="py" src="main.py">
+    </script>
+</div>
+</body>
+</html>
